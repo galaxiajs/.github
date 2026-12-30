@@ -2,7 +2,7 @@
 
 An interactive journey through space and time, in the browser. You build a star system, you hold the clock, and you see it as it would really look.
 
-## The picture stays true
+## Real sizes, distances and light
 
 Most space apps cheat so that you can see something: planets drawn many times too big, distances squeezed, night sides lit. Galaxia doesn't.
 
